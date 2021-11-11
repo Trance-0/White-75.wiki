@@ -1,10 +1,12 @@
 # White-75
 
-Goal: Develop longer concentration time and healthy working-life schedule.
+**Warning: this app currently works in the resolution of 2560x1440 (Portrait), the other screen configurations are still in development...**
+
+Goal: Develop longer concentration-time and healthy working-life schedule.
 
 ## Main function
 
-Reduce distractions and do less task.
+Reduce distractions and do fewer tasks.
 
 ## How it works
 
