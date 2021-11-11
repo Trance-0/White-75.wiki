@@ -1,63 +1,51 @@
-# White-75
+White-75
+Goal: Develop longer concentration time and healthy working-life schedule.
 
-目的，提升专注时间，培养专注习惯。
+Main function
+Reduce distractions and do less task.
 
-## 主要功能
+How it works
+Build a new task
+Record essential information
 
-减少打扰，持续专注，合理规划任务。
+task name
+deadline (can set default value in setting)
+tag (can set default value in setting)
+estimate time to finish (help to stop you when you are not efficient)
+Help user to divide harder task to several smaller part.
+Finish a task
+set notification time (one time working period) (deadline)
 
-## 主要流程
+timer (can choose not to notify)
 
-### 新建任务
+Sub note (act as a sticker to record interruptions)
 
-记录任务（3项）
+Show after finish the task.
+Stop the task manually
 
-* 任务名（必填）
-* 截止时间（可设置默认）
-* 标签（可设置默认）
-* 预计完成所需时间（选填）
-  * 任务拆分，对于高于专注时间的任务。（任务拆分后应设置不同的截止时间，按照分期计算折合到天完成）
+Complete (100%)
+Pause (Record completion, restart the task, postpone the task)
+Manage a task
+In main canvas
 
-### 完成任务
+Sorted by time
+Sorted by priority
+Sorted by tags
+In setting canvas
 
-设置提醒时间（最晚任务结束时间）（预计完成时间）
+Set tags
+Set background colors
+Set default tags
+Set default deadlines
+In statistics canvas
 
-计时（到时间提醒）
+Optimal concentration time
+Total task finished
+Total task failed and their reason
+Tips
 
-杂项清单
+Finish the task in a day, use present.
 
-* 任务完成后显示，用于展示之后做的任务
+Don't set repetitive events, divide the hard task into specific ones.
 
-手动结束任务
-
-* 完成（完成度100%）
-* 中断（**记录完成度**，任务顺延（子任务），任务失败（主任务））
-
-### 管理任务
-
-任务预览
-
-* 时间顺序（按截止时间排序）
-* 优先级顺序（按照标签和时间排序）
-* 标签查找
-
-设置
-
-* 设置标签优先级（权重）
-* 设置主题颜色
-* 设置默认标签
-* 设置默认时间
-
-统计
-
-* 最佳专注时间
-* 总完成任务数
-* 拖延数
-
- **注意事项**
-
-日常任务，每天必须完成的工作，日程表会比提醒更节约时间且有效
-
-不要设置重复事件，而是拆分大的任务
-
->[Icons](https://www.iconfont.cn/collections/detail?spm=a313x.7781069.0.da5a778a4&cid=19519)
+Icons
